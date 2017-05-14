@@ -1,6 +1,8 @@
 # Hello World!
 
-## Intro:
+CS4550 Web Development Project Page -- Seth Carroll
+
+## About Me:
 My name is Seth Carroll, and I'm a fourth-year student, entering my final year at Northeastern this fall. I'm a combined Cognitive Psychology and Computer Science major, and I added the Computer Science part after 3 years as a Psychology major.
 
 I will be co-oping as a mobile app developer at John Hancock Summer 2 and Fall, and it will be my third and final co-op. Though I will be doing app development, and I'm pretty new to the field in general, I think I will enjoy web development. The adaptibility, flexibility, and scalability of the web fascinates me, and I hope to enjoy the material in this course.
