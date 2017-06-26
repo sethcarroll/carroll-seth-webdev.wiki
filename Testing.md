@@ -31,4 +31,4 @@ An admin lists all users
 An admin edits/updates a particular user
 An admin removes a user"
 
-**8. Accessible form the Admin page, Admins can perform CRUD actions on users. **
+**8. Accessible form the Admin page, Admins can perform CRUD actions on users.**
